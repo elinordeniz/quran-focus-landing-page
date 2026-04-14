@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuraniyet — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --teal: #2ec4b6;
+      --gold: #f0a500;
+      --bg: #0f1117;
+      --card: #1a1d27;
+      --text: #e8eaf0;
+      --muted: #8b91a8;
+      --border: #2a2d3e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--teal), #1a9e94);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+
+    .brand-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 8px;
+    }
+
+    .lang-btn {
+      padding: 6px 16px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #fff;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 60px 24px 40px;
+      background: linear-gradient(180deg, #141720 0%, var(--bg) 100%);
+    }
+
+    .hero h1 {
+      font-size: clamp(24px, 5vw, 36px);
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* CONTENT */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+
+    .section h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section h2 .icon {
+      font-size: 18px;
+    }
+
+    .section p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .section p:last-child { margin-bottom: 0; }
+
+    .section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .section ul li {
+      color: var(--muted);
+      font-size: 15px;
+      padding: 6px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .section ul li::before {
+      content: "•";
+      color: var(--teal);
+      position: absolute;
+      left: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(46, 196, 182, 0.12);
+      color: var(--teal);
+      border: 1px solid rgba(46, 196, 182, 0.3);
+      border-radius: 8px;
+      padding: 4px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .updated {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 32px;
+    }
+
+    .contact-link {
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    .contact-link:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* LANG CONTENT */
+    [data-lang] { display: none; }
+    .lang-tr [data-lang="tr"] { display: block; }
+    .lang-en [data-lang="en"] { display: block; }
+
+    /* inline spans */
+    span[data-lang] { display: none; }
+    .lang-tr span[data-lang="tr"] { display: inline; }
+    .lang-en span[data-lang="en"] { display: inline; }
+  </style>
+</head>
+<body class="lang-tr">
+
+<header>
+  <div class="brand">
+    <div class="brand-icon">☪️</div>
+    <div>
+      <div class="brand-name">Kuraniyet</div>
+      <div class="brand-sub">
+        <span data-lang="tr">Zikir · Kuran · Odak</span>
+        <span data-lang="en">Dhikr · Quran · Focus</span>
+      </div>
+    </div>
+  </div>
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="setLang('tr')">🇹🇷 TR</button>
+    <button class="lang-btn" onclick="setLang('en')">🇬🇧 EN</button>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>
+    <span data-lang="tr">Gizlilik Politikası</span>
+    <span data-lang="en">Privacy Policy</span>
+  </h1>
+  <p>
+    <span data-lang="tr">Kuraniyet uygulamasının gizlilik taahhütleri</span>
+    <span data-lang="en">Privacy commitments of the Kuraniyet app</span>
+  </p>
+</div>
+
+<div class="container">
+
+  <p class="updated">
+    <span data-lang="tr">Son güncelleme: Nisan 2026</span>
+    <span data-lang="en">Last updated: April 2026</span>
+  </p>
+
+  <!-- Özet / Summary -->
+  <div class="section">
+    <div class="badge">
+      <span data-lang="tr">📋 Özet</span>
+      <span data-lang="en">📋 Summary</span>
+    </div>
+
+    <div data-lang="tr">
+      <p>Kuraniyet, kişisel verilerinizi <strong style="color:var(--text)">toplamaz, satmaz veya üçüncü taraflarla paylaşmaz.</strong> Tüm veriler yalnızca cihazınızda yerel olarak saklanır.</p>
+    </div>
+    <div data-lang="en">
+      <p>Kuraniyet does <strong style="color:var(--text)">not collect, sell, or share your personal data</strong> with third parties. All data is stored locally on your device only.</p>
+    </div>
+  </div>
+
+  <!-- Toplanan Veriler / Data Collected -->
+  <div class="section">
+    <h2><span class="icon">📦</span>
+      <span data-lang="tr">Saklanan Veriler</span>
+      <span data-lang="en">Data Stored</span>
+    </h2>
+
+    <div data-lang="tr">
+      <p>Uygulama yalnızca cihazınızda şu verileri saklar:</p>
+      <ul>
+        <li>Zikir sayım geçmişi ve günlük istatistikler</li>
+        <li>Favori ayet ve zikirler</li>
+        <li>Oluşturduğunuz özel zikir ve tesbihat setleri</li>
+        <li>Uygulama engelleme programları ve tercihler</li>
+        <li>Dil ve görünüm tercihleri</li>
+        <li>Günlük ayet bildirimi saati</li>
+      </ul>
+      <p style="margin-top:12px">Tüm bu veriler <strong style="color:var(--text)">yalnızca cihazınızda</strong> (SwiftData / UserDefaults) saklanır. Herhangi bir sunucuya gönderilmez.</p>
+    </div>
+
+    <div data-lang="en">
+      <p>The app stores only the following data on your device:</p>
+      <ul>
+        <li>Dhikr count history and daily statistics</li>
+        <li>Favorite verses and dhikr</li>
+        <li>Custom dhikr entries and tasbeeh sets you create</li>
+        <li>App blocking schedules and preferences</li>
+        <li>Language and appearance preferences</li>
+        <li>Daily verse notification time</li>
+      </ul>
+      <p style="margin-top:12px">All of this data is stored <strong style="color:var(--text)">only on your device</strong> (SwiftData / UserDefaults). Nothing is sent to any server.</p>
+    </div>
+  </div>
+
+  <!-- İzinler / Permissions -->
+  <div class="section">
+    <h2><span class="icon">🔐</span>
+      <span data-lang="tr">İstenen İzinler</span>
+      <span data-lang="en">Permissions Requested</span>
+    </h2>
+
+    <div data-lang="tr">
+      <ul>
+        <li><strong style="color:var(--text)">Bildirimler</strong> — Günlük ayet hatırlatması göndermek için. İsteğe bağlı, istediğiniz zaman kapatabilirsiniz.</li>
+        <li><strong style="color:var(--text)">Ekran Süresi (Screen Time)</strong> — Seçtiğiniz uygulamaları belirlediğiniz saatlerde engellemek için. Yalnızca siz izin verirseniz ve yalnızca kendi cihazınızda çalışır.</li>
+      </ul>
+    </div>
+    <div data-lang="en">
+      <ul>
+        <li><strong style="color:var(--text)">Notifications</strong> — To send the daily verse reminder. Optional, can be disabled at any time.</li>
+        <li><strong style="color:var(--text)">Screen Time</strong> — To block selected apps during your chosen focus hours. Only works if you grant permission and only on your own device.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Apple Watch -->
+  <div class="section">
+    <h2><span class="icon">⌚</span> Apple Watch</h2>
+
+    <div data-lang="tr">
+      <p>Uygulamanın Apple Watch bileşeni (KuraniyetWatch), favori zikirlerinizi ve günlük ayet verisini iPhone'dan aktarmak için <strong style="color:var(--text)">WatchConnectivity</strong> çerçevesini kullanır. Bu iletişim yalnızca kişisel cihazlarınız arasında gerçekleşir, hiçbir veri dışarıya çıkmaz.</p>
+    </div>
+    <div data-lang="en">
+      <p>The Apple Watch companion app (KuraniyetWatch) uses <strong style="color:var(--text)">WatchConnectivity</strong> to transfer your favorite dhikr and daily verse data from your iPhone. This communication happens only between your personal devices — no data leaves your devices.</p>
+    </div>
+  </div>
+
+  <!-- Üçüncü Taraflar / Third Parties -->
+  <div class="section">
+    <h2><span class="icon">🚫</span>
+      <span data-lang="tr">Üçüncü Taraf Paylaşımı</span>
+      <span data-lang="en">Third-Party Sharing</span>
+    </h2>
+
+    <div data-lang="tr">
+      <p>Kuraniyet herhangi bir üçüncü taraf analitik, reklam veya veri toplama SDK'sı <strong style="color:var(--text)">içermez</strong>. Verileriniz hiçbir şirkete satılmaz veya aktarılmaz.</p>
+    </div>
+    <div data-lang="en">
+      <p>Kuraniyet does <strong style="color:var(--text)">not include</strong> any third-party analytics, advertising, or data collection SDKs. Your data is never sold or transferred to any company.</p>
+    </div>
+  </div>
+
+  <!-- Değişiklikler / Changes -->
+  <div class="section">
+    <h2><span class="icon">🔄</span>
+      <span data-lang="tr">Politika Değişiklikleri</span>
+      <span data-lang="en">Policy Changes</span>
+    </h2>
+
+    <div data-lang="tr">
+      <p>Bu gizlilik politikası zaman zaman güncellenebilir. Önemli değişiklikler olması durumunda bu sayfa güncellenir. Uygulamayı kullanmaya devam etmeniz güncel politikayı kabul ettiğiniz anlamına gelir.</p>
+    </div>
+    <div data-lang="en">
+      <p>This privacy policy may be updated from time to time. In the event of significant changes, this page will be updated. Continued use of the app constitutes acceptance of the current policy.</p>
+    </div>
+  </div>
+
+  <!-- İletişim / Contact -->
+  <div class="section">
+    <h2><span class="icon">✉️</span>
+      <span data-lang="tr">İletişim</span>
+      <span data-lang="en">Contact</span>
+    </h2>
+
+    <div data-lang="tr">
+      <p>Gizlilik ile ilgili sorularınız için:</p>
+      <p><a class="contact-link" href="https://github.com/elinordeniz">github.com/elinordeniz</a></p>
+    </div>
+    <div data-lang="en">
+      <p>For privacy-related questions:</p>
+      <p><a class="contact-link" href="https://github.com/elinordeniz">github.com/elinordeniz</a></p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Kuraniyet · <span data-lang="tr">Tüm hakları saklıdır</span><span data-lang="en">All rights reserved</span></p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.body.className = 'lang-' + lang;
+    document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+    document.querySelector('.lang-btn[onclick*="' + lang + '"]').classList.add('active');
+    document.documentElement.lang = lang;
+  }
+</script>
+
+</body>
+</html>
